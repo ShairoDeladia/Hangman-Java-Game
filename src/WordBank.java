@@ -4,7 +4,7 @@ public class WordBank {
 
     public String getWord(){
         Random random = new Random();
-        return words[random.nextInt(0,6)];
+        return words[random.nextInt(words.length)];
     }
 
 }
